@@ -35,3 +35,5 @@ En filosofía, un argumento es una lista de premisas y una conclusión. Lo escri
 Cada clase incluye lecturas gratuitas específicas y libros comerciales opcionales. No necesitas comprar libros para seguir el curso.
 
 [Ir a la primera clase]({{ "/mente-cuerpo/dualismo/" | relative_url }})
+
+**Siguiente módulo:** [02 · La mente como cómputo]({{ "/mente-computo/" | relative_url }})

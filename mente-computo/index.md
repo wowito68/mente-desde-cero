@@ -35,3 +35,5 @@ En este módulo "cómputo" tiene un sentido técnico: transformar símbolos seg�
 Cada clase incluye lecturas gratuitas específicas y libros comerciales opcionales. No necesitas comprar libros para seguir el curso.
 
 [Ir a la primera clase]({{ "/mente-computo/maquinas-de-turing/" | relative_url }})
+
+**Siguiente módulo:** [03 · Objeciones: la habitación china y la conciencia]({{ "/objeciones/" | relative_url }})

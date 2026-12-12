@@ -27,6 +27,6 @@ Un curso abierto sobre una pregunta que une la filosofía, la neurociencia y la 
 
 **Primera clase:** 01 Mente y cuerpo → 01 El problema mente–cuerpo y el dualismo.
 
-**Estado:** curso en construcción. Ya están disponibles las tres primeras clases del módulo 01. Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
+**Estado:** curso en construcción. Ya están disponibles el módulo 01 completo, con tres clases, y el módulo 02, con tres clases sobre la mente como cómputo. Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
 
 [Comenzar por el problema mente–cuerpo]({{ "/mente-cuerpo/" | relative_url }})

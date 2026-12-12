@@ -1,0 +1,20 @@
+title: Filosofía de la Mente y Ciencia Cognitiva desde Cero
+description: Qué es una mente, si puede ser un cómputo y qué dicen la ciencia y la filosofía sobre la conciencia, con experimentos en Python.
+theme: just-the-docs
+url: https://wowito68.github.io
+baseurl: /mente-desde-cero
+lang: es
+search_enabled: true
+color_scheme: light
+aux_links:
+  Portafolio de Guillermo: https://wowito68.github.io/
+  Neurocomputación desde Cero: https://wowito68.github.io/neuro-desde-cero/
+  Topología Computacional desde Cero: https://wowito68.github.io/topologia-desde-cero/
+  Sistemas Dinámicos Computacionales desde Cero: https://wowito68.github.io/dinamicos-desde-cero/
+  Teoría de Categorías desde Cero: https://wowito68.github.io/categorias-desde-cero/
+  Visión desde Cero: https://wowito68.github.io/vision-desde-cero/
+  Repositorio: https://github.com/wowito68/mente-desde-cero
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
